@@ -11,6 +11,14 @@ Software engineer and project lead with **20+ years** of building business softw
 - 📫 **Reach me:** [dewanta@gmail.com](mailto:dewanta@gmail.com)
 - ⚡ **Off the keyboard:** easy runs, retro Vespa, Pokémon TCG, and teaching my kid math with *jarimatika* ✋
 
+### 🤖 AI in My Workflow
+I use AI as part of how I build software day to day:
+- **Agentic coding:** I use **Claude Code** and other coding agents for features, refactors and code review, with specs, tests and review gates so the output stays reliable.
+- **Self-hosted AI agent:** I run an always-on AI agent gateway on my homelab (systemd + Cloudflare Tunnel) that can reach my dev servers over SSH, runs scheduled jobs, and handles reusable skills.
+- **MCP & tool integration:** I connect LLMs to real systems (databases, Docker hosts, browsers, docs) through the Model Context Protocol and tool calling.
+- **Grounded LLM features:** in my apps, the LLM only puts into words what the app has already calculated from real data, so it doesn't invent numbers.
+- **AI for delivery:** I use AI to speed up BRDs, project plans, meeting minutes and progress reports, with a human approving each step.
+
 ### 🛠️ Tech Stack
 - **Languages:** Go, C#, JavaScript / TypeScript, Dart, Swift, SQL
 - **Frontend:** Astro, Vue (Pinia), Angular, HTMX
@@ -18,7 +26,8 @@ Software engineer and project lead with **20+ years** of building business softw
 - **Mobile:** Flutter, .NET MAUI, Swift / iOS
 - **Data:** MySQL, SQL Server
 - **DevOps & Infra:** Docker, Docker Compose, Docker Hub, Jenkins, Linux, WSL2, Cloudflare Tunnel, Tailscale, AWS Serverless
-- **Tools:** Git, Neovim, Claude Code
+- **AI & LLM:** Claude Code, Claude / Qwen models, MCP, agent frameworks, prompt & tool design
+- **Tools:** Git, Neovim
 
 ### 🌟 Projects
 - **Auth API**: a central authentication service with single sign-on and role-based access for all my apps. *(Live)*
