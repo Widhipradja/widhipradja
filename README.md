@@ -20,7 +20,7 @@ I use AI as part of how I build software day to day:
 - **AI for delivery:** I use AI to speed up BRDs, project plans, meeting minutes and progress reports, with a human approving each step.
 
 ### 🛠️ Tech Stack
-- **Languages:** Go, C#, JavaScript / TypeScript, Dart, Swift, SQL
+- **Languages:** Go, C#, JavaScript, SQL
 - **Frontend:** Astro, Vue (Pinia), Angular, HTMX
 - **Backend:** Go, ASP.NET (Web API / Minimal API)
 - **Mobile:** Flutter, .NET MAUI, Swift / iOS
