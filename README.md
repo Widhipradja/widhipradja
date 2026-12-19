@@ -3,10 +3,9 @@
 Software engineer and project lead with **20+ years** of building business software. I take projects all the way from requirements to production, and in my own time I build and self-host a small set of apps for family and community use.
 
 ### 🚀 About Me
-- 🧭 **Day job:** I lead enterprise projects such as supply-chain portals, kanban/warehouse systems, permit digitalization and approval workflows, from BRD and planning through delivery.
-- 🏠 **After hours:** I run a self-hosted homelab (Ubuntu + Docker Compose behind Cloudflare Tunnel and Tailscale) with about 20 services, all on one shared auth service.
+- 🧭 **Day job:** I lead enterprise projects in **C#** and **JavaScript**, from BRD and project planning through development and delivery.
+- 🏠 **After hours:** I build personal apps with **Go**, **Astro + Vue** and **Flutter**, and self-host them on a homelab (Ubuntu + Docker Compose behind Cloudflare Tunnel and Tailscale).
 - 🤖 **Currently exploring:** AI-assisted development and agent workflows (Claude Code, autonomous agents, LLM features grounded in real user data).
-- 🌱 **Learning:** going deeper on **Go** for backend services and **Astro + Vue** for fast, mostly static frontends.
 - 👯 **Open to:** collaborating on research, education tech, and community tools.
 - 📫 **Reach me:** [dewanta@gmail.com](mailto:dewanta@gmail.com)
 - ⚡ **Off the keyboard:** easy runs, retro Vespa, Pokémon TCG, and teaching my kid math with *jarimatika* ✋
@@ -20,18 +19,31 @@ I use AI as part of how I build software day to day:
 - **AI for delivery:** I use AI to speed up BRDs, project plans, meeting minutes and progress reports, with a human approving each step.
 
 ### 🛠️ Tech Stack
-- **Languages:** Go, C#, JavaScript, SQL
-- **Frontend:** Astro, Vue (Pinia), Angular, HTMX
-- **Backend:** Go, ASP.NET (Web API / Minimal API)
-- **Mobile:** Flutter, .NET MAUI, Swift / iOS
-- **Data:** MySQL, SQL Server
+| | Work | Personal |
+|---|---|---|
+| **Languages** | C#, JavaScript, SQL | Go, TypeScript / JavaScript, Dart |
+| **Frontend** | ASP.NET WebForms, Angular, JavaScript | Astro, Vue (Pinia), HTMX |
+| **Backend** | ASP.NET Web API / Minimal API | Go |
+| **Mobile** | — | Flutter |
+| **Data** | SQL Server | MySQL |
+
 - **DevOps & Infra:** Docker, Docker Compose, Docker Hub, Jenkins, Linux, WSL2, Cloudflare Tunnel, Tailscale, AWS Serverless
 - **AI & LLM:** Claude Code, Claude / Qwen models, MCP, agent frameworks, prompt & tool design
 - **Tools:** Git, Neovim
 
-### 🌟 Projects
-- **Auth API**: a central authentication service with single sign-on and role-based access for all my apps. *(Live)*
-- **App Launcher & Dashboard**: one portal that lists every app a user is allowed to open. *(Live)*
+### 💼 Work Projects *(C# · JavaScript)*
+These are enterprise systems I lead or have led. The code is private.
+- **SCM Portal**: a supply-chain portal for suppliers and contract purchase orders.
+- **Kanban Station**: kanban-based material replenishment on the shop floor.
+- **Warehouse DO**: warehouse delivery order processing and tracking.
+- **Permit Digitalization**: replaces paper work permits with digital approval workflows.
+- **ADR Enhancement**: enhancements to an approval system integrated with SAP, built on ASP.NET Web API + WebForms.
+
+### 🏠 Personal Projects *(Go · Astro + Vue · Flutter)*
+- [**tenantkit**](https://github.com/widhipradja/tenantkit): a Go toolkit for building multi-tenant services. *(Active)*
+- [**MBL App**](https://github.com/widhipradja/mbl_app_mobile): a cross-platform mobile app built with **Flutter**. *(Active)*
+- **Auth API**: a central authentication service with single sign-on and role-based access for all my apps, built in **Go**. *(Live)*
+- **App Launcher & Dashboard**: one portal that lists every app a user is allowed to open, built with **Astro + Vue**. *(Live)*
 - **Generus App**: an education tracker that records children's progress, achievements and attendance so teachers and parents can follow along. Built with **Astro + Vue**. *(Live)*
 - **Finance App**: tracks personal and community finances, including event recaps and reports. *(Live)*
 - **Setoran App**: records and reports deposits for community groups. *(Live)*
@@ -39,10 +51,9 @@ I use AI as part of how I build software day to day:
 - **Event Tracking App**: real-time event tracking and analytics in **Go**. *(In Progress)*
 
 ### 📈 GitHub Stats
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=widhipradja&show_icons=true&theme=radical&hide_border=true" alt="Widhipradja's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=widhipradja&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</p>
+![Widhipradja's GitHub Stats](https://github-readme-stats.vercel.app/api?username=widhipradja&show_icons=true&theme=radical&hide_border=true)
+
+> Most of my Go APIs and Astro + Vue webapps live in private repositories.
 
 ### 🌐 Connect with Me
 - [LinkedIn](https://www.linkedin.com/in/dewanta-widhipradja-78403654)
